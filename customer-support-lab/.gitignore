@@ -1,0 +1,7 @@
+.n8n/
+.venv/
+logs/
+*.db
+*.db-*
+__pycache__/
+.pytest_cache/
